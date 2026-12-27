@@ -1,0 +1,23 @@
+{
+  "info": {
+    "url_png_icon_64x64": "https://i.postimg.cc/vYmJ3Ytc/Logo-Small.png",
+    "url_png_logo": "https://i.postimg.cc/KGY6JGD8/Logo-Large.png",
+    "location": "",
+    "social": {
+      "twitter_handle": "",
+      "telegram_handle": "",
+      "facebook_handle": "",
+      "youtube_handle": "",
+      "twitch_handle": "",
+      "discord_handle": "",
+      "github_handle": ""
+    },
+    "my-pool-ids": {
+      "0": "bd5e6901bd2bb6e2e129a4a108b9c598792b5fec468d2217f4e4a1ca"
+    },
+    "about": {
+      "me": "",
+      "server": ""
+    }
+  }
+}
